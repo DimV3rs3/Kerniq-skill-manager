@@ -35,7 +35,7 @@ class PluginImpl(Plugin):
         self._manifest = PluginManifest(
             plugin_id="plugin_skill_manager",
             name="Skill Manager",
-            version="1.0.0",
+            version="1.0.1",
             api_version="1.0",
             manifest_version="1.0",
             entry_point="main.PluginImpl",

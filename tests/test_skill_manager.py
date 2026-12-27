@@ -277,12 +277,12 @@ def test_tools_are_offered_and_round_trip(tmp_path: Path, monkeypatch):
     assert "- demo:" in note
     assert "Open NOTES.md" not in note
 
-    from Kerniq.plugins.distribution import KIT_IDS
+    from Kerniq.plugins.distribution import BASE_IDS
     from Kerniq.plugins.folder_tools import register_folder_tools
     from Kerniq.plugins.base import PluginContext
     from Kerniq.tools.registry import ToolRegistry
 
-    assert "plugin_skill_manager" in KIT_IDS
+    assert "plugin_skill_manager" in BASE_IDS
     registry = ToolRegistry()
     register_folder_tools(
         plugin,
